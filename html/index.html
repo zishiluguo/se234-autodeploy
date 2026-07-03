@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的个人主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+        }
+        .avatar {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #f0f0f0;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        h1 {
+            color: #2d3748;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #667eea;
+            font-size: 18px;
+            font-weight: 500;
+            margin-bottom: 25px;
+        }
+        .info-list {
+            text-align: left;
+            background: #f7fafc;
+            padding: 25px;
+            border-radius: 12px;
+            line-height: 2.2;
+            color: #4a5568;
+            font-size: 16px;
+        }
+        .tag {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-right: 8px;
+        }
+        .footer {
+            margin-top: 25px;
+            color: #718096;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- 头像：用自己的本地照片就把src改成"./avatar.jpg"，并把图片放到html文件夹 -->
+        <img class="avatar" src="https://picsum.photos/id/64/200/200" alt="个人头像">
+        
+        <!-- ========== 修改以下个人信息即可 ========== -->
+        <h1>张三</h1>
+        <p class="subtitle">Software Engineering · 2024</p>
+        <div class="info-list">
+            <p><span class="tag">20242176</span>20242176</p>
+            <p><span class="tag">Lab</span>SE234 Lab07 </p>
+            <p><span class="tag">Status</span>✅ Secondautomatic deployment succeeded</p>
+            <p><span class="tag">Update</span>add personal avatar and introduction</p>
+            <p><span class="tag">Time</span>2026.7</p>
+        </div>
+        <p class="footer">Powered by GitHub Actions + AWS EC2</p>
+        <!-- ========== 个人信息修改结束 ========== -->
+    </div>
+</body>
+</html>
